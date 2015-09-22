@@ -7,7 +7,7 @@ Many of these issues occur due to the application behaving in a correct manner, 
 
 
 
-** References**
+**References**
 
 **[1]**[http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1281254&tag=1](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=1281254&tag=1)
 
